@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Gym Blog | Premium Fitness & Workout Articles</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore expert fitness tips, workout routines, strength training guides, and nutrition advice from PowerFit Gym. Unleash your inner strength today.">
+    <meta name="keywords" content="fitness, gym, workout, strength training, chest workout, fat loss, leg day, workout routines, fitness blog">
+    <meta name="author" content="PowerFit Gym">
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,800;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo">
+                <svg viewBox="0 0 100 30" class="logo-svg">
+                    <path d="M5,5 L15,5 L15,10 L10,10 L10,25 L5,25 Z" fill="#ff5722" />
+                    <polygon points="12,5 20,5 25,25 20,25" fill="#ffffff" />
+                    <polygon points="25,5 30,5 23,25 18,25" fill="#ff5722" />
+                    <text x="35" y="22" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="20" fill="#ffffff">POWER</text>
+                    <text x="78" y="22" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="20" fill="#ff5722">FIT</text>
+                </svg>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#" class="nav-link">Workouts</a></li>
+                    <li><a href="#" class="nav-link active">Blog</a></li>
+                    <li><a href="#" class="nav-link">Gyms</a></li>
+                    <li><a href="#" class="nav-link">Testimonials</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#join" class="btn btn-primary btn-nav">Join Us</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)), url('images/hero_bg.png');">
+        <div class="hero-content">
+            <span class="hero-badge">PowerFit Journal</span>
+            <h1 class="hero-title">UNLEASH YOUR <span class="text-orange">LIMITS</span></h1>
+            <p class="hero-subtitle">Elevate your training, master your body, and gain elite insight from our certified training coaches. Your ultimate fitness resource starts here.</p>
+            <a href="#featured" class="btn btn-primary btn-large">Start Your Fitness Journey</a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+        </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="main-container" id="featured">
+        
+        <!-- Featured Post Section -->
+        <section class="featured-section">
+            <h2 class="section-title">FEATURED ARTICLE <span class="title-line"></span></h2>
+            <div class="featured-card">
+                <div class="featured-img-container">
+                    <img src="images/featured_article.png" alt="High intensity barbell lift" class="featured-image">
+                    <span class="category-badge">Muscle Building</span>
+                </div>
+                <div class="featured-content">
+                    <div class="meta-info">
+                        <span><i class="fa-regular fa-calendar"></i> June 10, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 8 Min Read</span>
+                    </div>
+                    <h3 class="featured-post-title"><a href="#">The Ultimate Hypertrophy Guide: How to Build Lasting Muscle</a></h3>
+                    <p class="featured-desc">Hypertrophy training is the gold standard for muscle growth. In this comprehensive guide, we break down the exact science of muscular hypertrophy, progressive overload, and rest ratios to help you pack on clean mass and build a powerful physique.</p>
+                    <div class="author-info">
+                        <div class="author-avatar-placeholder"><i class="fa-solid fa-user-ninja"></i></div>
+                        <div class="author-meta">
+                            <span class="author-name">Head Coach Ryan</span>
+                            <span class="author-title">Master Trainer</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-secondary">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Page Layout: Grid + Sidebar -->
+        <div class="blog-layout">
+            
+            <!-- Left Side: Blog Grid -->
+            <div class="blog-main">
+                <div class="blog-grid-header">
+                    <h2 class="section-title">LATEST WORKOUT GUIDES <span class="title-line"></span></h2>
+                    <span class="results-count" id="results-count">Showing 6 articles</span>
+                </div>
+                
+                <div class="blog-grid" id="blog-grid">
+                    
+                    <!-- Card 1 -->
+                    <article class="blog-card" data-category="Strength" data-tags="chest,bench press,strength,beginners">
+                        <div class="card-img-container">
+                            <img src="images/chest_workout.png" alt="Dumbbell bench press exercise" class="card-image">
+                            <span class="card-category">Strength</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span><i class="fa-regular fa-calendar"></i> June 8, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 Min Read</span>
+                            </div>
+                            <h4 class="card-title"><a href="#">Best Chest Workouts for Beginners</a></h4>
+                            <p class="card-text">Build a solid upper body foundation with these essential chest movements. From dumbbell presses to pushups, master the form and start growing.</p>
+                            <div class="card-footer">
+                                <div class="card-author">
+                                    <div class="author-circle">CA</div>
+                                    <span>Coach Alex</span>
+                                </div>
+                                <a href="#" class="read-more">Read <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="blog-card" data-category="Conditioning" data-tags="conditioning,full body,routines,hiit">
+                        <div class="card-img-container">
+                            <img src="images/full_body.png" alt="Kettlebell swing workout" class="card-image">
+                            <span class="card-category">Conditioning</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span><i class="fa-regular fa-calendar"></i> June 5, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 6 Min Read</span>
+                            </div>
+                            <h4 class="card-title"><a href="#">Full Body Workout Routine</a></h4>
+                            <p class="card-text">A complete full-body program to maximize calorie burn and metabolic conditioning. Perfect for tight schedules and functional power.</p>
+                            <div class="card-footer">
+                                <div class="card-author">
+                                    <div class="author-circle">SJ</div>
+                                    <span>Sarah Jenkins</span>
+                                </div>
+                                <a href="#" class="read-more">Read <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="blog-card" data-category="Powerlifting" data-tags="strength,powerlifting,deadlift,tips">
+                        <div class="card-img-container">
+                            <img src="images/strength_tips.png" alt="Deadlifting with chalk dust" class="card-image">
+                            <span class="card-category">Powerlifting</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span><i class="fa-regular fa-calendar"></i> June 2, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 Min Read</span>
+                            </div>
+                            <h4 class="card-title"><a href="#">Strength Training Tips</a></h4>
+                            <p class="card-text">Unlock your true capacity with these expert lift cues. Learn to recruit more muscle fibers, optimize leverage, and lift heavier.</p>
+                            <div class="card-footer">
+                                <div class="card-author">
+                                    <div class="author-circle">MI</div>
+                                    <span>Marcus Iron</span>
+                                </div>
+                                <a href="#" class="read-more">Read <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="blog-card" data-category="Cardio" data-tags="cardio,fat loss,hiit,battle ropes">
+                        <div class="card-img-container">
+                            <img src="images/fat_loss.png" alt="HIIT battle ropes routine" class="card-image">
+                            <span class="card-category">Cardio</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span><i class="fa-regular fa-calendar"></i> May 28, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 Min Read</span>
+                            </div>
+                            <h4 class="card-title"><a href="#">Fat Loss Exercises</a></h4>
+                            <p class="card-text">Torch body fat and maintain lean muscle mass with these high-intensity moves. Shred your physique with scientific conditioning.</p>
+                            <div class="card-footer">
+                                <div class="card-author">
+                                    <div class="author-circle">ES</div>
+                                    <span>Emma Swift</span>
+                                </div>
+                                <a href="#" class="read-more">Read <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="blog-card" data-category="Strength" data-tags="squats,legs,strength,leg day">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&q=80&w=800" alt="Weighted squat rack" class="card-image">
+                            <span class="card-category">Strength</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span><i class="fa-regular fa-calendar"></i> May 25, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 6 Min Read</span>
+                            </div>
+                            <h4 class="card-title"><a href="#">Leg Day Workout Guide</a></h4>
+                            <p class="card-text">Stop skipping leg day. Master the back squat, Romanian deadlift, and walking lunges for lower-body power and core stability.</p>
+                            <div class="card-footer">
+                                <div class="card-author">
+                                    <div class="author-circle">CA</div>
+                                    <span>Coach Alex</span>
+                                </div>
+                                <a href="#" class="read-more">Read <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="blog-card" data-category="Lifestyle" data-tags="home,gym,training,lifestyle">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=800" alt="Home dumbbells workout" class="card-image">
+                            <span class="card-category">Lifestyle</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span><i class="fa-regular fa-calendar"></i> May 20, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 Min Read</span>
+                            </div>
+                            <h4 class="card-title"><a href="#">Home vs Gym Training</a></h4>
+                            <p class="card-text">Can you build equivalent muscle at home? We compare the equipment access, workout intensity, and budget of both styles.</p>
+                            <div class="card-footer">
+                                <div class="card-author">
+                                    <div class="author-circle">DK</div>
+                                    <span>David K.</span>
+                                </div>
+                                <a href="#" class="read-more">Read <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+                <div class="no-results" id="no-results">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <p>No articles found matching your criteria.</p>
+                    <button class="btn btn-secondary" id="reset-filters">Reset All Filters</button>
+                </div>
+            </div>
+
+            <!-- Right Side: Sidebar -->
+            <aside class="blog-sidebar">
+                
+                <!-- Search Widget -->
+                <div class="sidebar-widget search-widget">
+                    <h3 class="widget-title">Search Articles</h3>
+                    <div class="search-form">
+                        <input type="text" id="search-input" placeholder="Search workouts...">
+                        <button type="button" class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </div>
+                </div>
+
+                <!-- Workout Categories Widget -->
+                <div class="sidebar-widget categories-widget">
+                    <h3 class="widget-title">Workout Categories</h3>
+                    <ul class="categories-list">
+                        <li><a href="#" class="cat-filter active" data-cat="all">All Categories <span class="cat-count">6</span></a></li>
+                        <li><a href="#" class="cat-filter" data-cat="Strength">Strength <span class="cat-count">2</span></a></li>
+                        <li><a href="#" class="cat-filter" data-cat="Conditioning">Conditioning <span class="cat-count">1</span></a></li>
+                        <li><a href="#" class="cat-filter" data-cat="Powerlifting">Powerlifting <span class="cat-count">1</span></a></li>
+                        <li><a href="#" class="cat-filter" data-cat="Cardio">Cardio <span class="cat-count">1</span></a></li>
+                        <li><a href="#" class="cat-filter" data-cat="Lifestyle">Lifestyle <span class="cat-count">1</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Recent Posts Widget -->
+                <div class="sidebar-widget recent-widget">
+                    <h3 class="widget-title">Recent Posts</h3>
+                    <div class="recent-post-item">
+                        <img src="images/chest_workout.png" alt="Dumbbell press thumbnail">
+                        <div class="recent-post-details">
+                            <a href="#">Best Chest Workouts for Beginners</a>
+                            <span class="recent-date">June 8, 2026</span>
+                        </div>
+                    </div>
+                    <div class="recent-post-item">
+                        <img src="images/full_body.png" alt="Kettlebell swing thumbnail">
+                        <div class="recent-post-details">
+                            <a href="#">Full Body Workout Routine</a>
+                            <span class="recent-date">June 5, 2026</span>
+                        </div>
+                    </div>
+                    <div class="recent-post-item">
+                        <img src="images/strength_tips.png" alt="Powerlifter thumbnail">
+                        <div class="recent-post-details">
+                            <a href="#">Strength Training Tips</a>
+                            <span class="recent-date">June 2, 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Popular Tags Widget -->
+                <div class="sidebar-widget tags-widget">
+                    <h3 class="widget-title">Popular Tags</h3>
+                    <div class="tags-cloud">
+                        <a href="#" class="tag-pill" data-tag="chest">#chest</a>
+                        <a href="#" class="tag-pill" data-tag="strength">#strength</a>
+                        <a href="#" class="tag-pill" data-tag="hiit">#hiit</a>
+                        <a href="#" class="tag-pill" data-tag="deadlift">#deadlift</a>
+                        <a href="#" class="tag-pill" data-tag="squats">#squats</a>
+                        <a href="#" class="tag-pill" data-tag="legs">#legs</a>
+                        <a href="#" class="tag-pill" data-tag="home">#home</a>
+                        <a href="#" class="tag-pill" data-tag="training">#training</a>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="testimonials-container">
+            <span class="testimonial-badge">Success Stories</span>
+            <h2 class="testimonial-section-title">THE POWERFIT TEAM TRANSFORMATION</h2>
+            
+            <div class="testimonial-slider">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide active">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-quote">"PowerFit Gym completely redefined how I view lifting. Under Coach Ryan's direction, I built 15 lbs of lean mass and increased my deadlift by 100 lbs in just 6 months. The articles and training tips in the blog keep me locked into correct posture and nutritional timing!"</p>
+                    <div class="member-profile">
+                        <div class="member-avatar"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="member-info">
+                            <h4 class="member-name">Marcus Cole</h4>
+                            <span class="member-achievement">Lost 8% Body Fat & Gained Strength</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-quote">"I was skeptical of gym workout programs, but the Full Body Routine and Fat Loss guides from the PowerFit blog helped me kickstart a healthy lifestyle. Now, I train 4 times a week, feel more energized, and have crushed all my initial weight loss goals."</p>
+                    <div class="member-profile">
+                        <div class="member-avatar"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="member-info">
+                            <h4 class="member-name">Elena Rostova</h4>
+                            <span class="member-achievement">Shredded 20 lbs & Improved Cardio</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="testimonial-slide">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-quote">"The powerlifting tips on the website are world-class. Mastering muscular recruitment and deadlift leverage helped me recover from an old back injury and break my personal squat records. PowerFit is more than a gym, it's a vault of performance knowledge."</p>
+                    <div class="member-profile">
+                        <div class="member-avatar"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="member-info">
+                            <h4 class="member-name">James Vance</h4>
+                            <span class="member-achievement">Elite Squat & Deadlift Athlete</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-arrow prev" aria-label="Previous Success Story"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-arrow next" aria-label="Next Success Story"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section" id="join">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2>JOIN THE <span class="text-orange">POWER LIST</span></h2>
+                <p>Receive exclusive workout routines, tactical muscle-building advice, fat loss guides, and early access to PowerFit gym promotions directly in your inbox.</p>
+            </div>
+            <div class="newsletter-form-container">
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="input-wrapper">
+                        <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <div class="consent-wrapper">
+                        <input type="checkbox" id="newsletter-consent" required>
+                        <label for="newsletter-consent">I agree to receive training advice and newsletters from PowerFit Gym.</label>
+                    </div>
+                </form>
+                <div class="newsletter-status" id="newsletter-status"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column brand-col">
+                <svg viewBox="0 0 100 30" class="logo-svg footer-logo">
+                    <path d="M5,5 L15,5 L15,10 L10,10 L10,25 L5,25 Z" fill="#ff5722" />
+                    <polygon points="12,5 20,5 25,25 20,25" fill="#ffffff" />
+                    <polygon points="25,5 30,5 23,25 18,25" fill="#ff5722" />
+                    <text x="35" y="22" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="20" fill="#ffffff">POWER</text>
+                    <text x="78" y="22" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="20" fill="#ff5722">FIT</text>
+                </svg>
+                <p class="footer-desc">Premium gym brand offering state-of-the-art training facilities, elite coaching, and a driven community to push you beyond your limits.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="PowerFit Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="PowerFit YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="PowerFit X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="PowerFit Facebook"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Membership Info</a></li>
+                    <li><a href="#">Gym Facilities</a></li>
+                    <li><a href="#">Personal Trainers</a></li>
+                    <li><a href="#">Group Fitness Classes</a></li>
+                    <li><a href="#">Success Stories</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4 class="footer-title">Workout Articles</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Strength & Conditioning</a></li>
+                    <li><a href="#">Powerlifting Mechanics</a></li>
+                    <li><a href="#">High Intensity Cardio</a></li>
+                    <li><a href="#">Muscle Recovery Tips</a></li>
+                    <li><a href="#">Nutrition Plans</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4 class="footer-title">Contact & Location</h4>
+                <ul class="contact-details">
+                    <li><i class="fa-solid fa-map-pin"></i> 890 Iron Forge Lane, Suite 100, Sector 4, Fitness City</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (800) 555-IRON</li>
+                    <li><i class="fa-solid fa-envelope"></i> contact@powerfitgym.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Mon - Sun: 5:00 AM - 11:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 PowerFit Gym. All Rights Reserved. Built for high performance.</p>
+                <div class="footer-policies">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for Newsletter / Interactivity -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fa-solid fa-circle-check toast-icon"></i>
+            <div class="toast-message">
+                <span class="toast-title">Subscription Complete!</span>
+                <span class="toast-body">Check your inbox for your first workout guide.</span>
+            </div>
+        </div>
+        <button class="toast-close" id="toast-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
